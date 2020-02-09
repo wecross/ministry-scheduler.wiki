@@ -19,3 +19,7 @@ Here's how I see this working:
 
  * for messaging, we need contact information for each user.
  * a message consists of a whatsapp or SMS message (or possibly email). I'd prefer Whatsapp message (via Whatsapp business API) since it's probably a lot cheaper than integrating a SMS provider (see twilio). For users that don't have whatsapp, we'll use SMS.
+
+## Tech stack
+
+to be discussed
