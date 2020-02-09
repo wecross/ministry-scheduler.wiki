@@ -1,6 +1,7 @@
 # Purpose
 
 To help make monthly ministry/preaching planning easier.
+Don't want to build this as a mobile app, since we want it to be as low-friction as possible, don't want to force users to install apps, etc
 
 ## Workflow
 
@@ -13,3 +14,8 @@ Here's how I see this working:
  * it should be possible to click the button again to see another variation. Also, via d&d, the admin will be able to modify the schedule (the app will be smart enough to only allow valid configurations)
  * after a valid schedule is generated, it will be published online, and a message will be sent to all users so they can see the planning.
  * 3-4 days before each sermon, each user (preacher) will be messaged with a soft reminder and a blessing and encouragement for the sermon to be preached.
+
+## Messaging
+
+ * for messaging, we need contact information for each user.
+ * a message consists of a whatsapp or SMS message (or possibly email). I'd prefer Whatsapp message (via Whatsapp business API) since it's probably a lot cheaper than integrating a SMS provider (see twilio). For users that don't have whatsapp, we'll use SMS.
